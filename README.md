@@ -37,7 +37,7 @@ Everything else (LangChain, ChromaDB, the embedding model, Streamlit) is install
 Open **Command Prompt** and run:
 
 ```bat
-git clone https://github.com/gameingwithrohan-cell/rag-qa-pipeline.git
+git clone https://github.com/RParameswar/rag-qa-pipeline.git
 cd rag-qa-pipeline
 setup.bat
 ```
@@ -57,7 +57,7 @@ Your browser opens at **http://localhost:8501**. Press `Ctrl + C` in the termina
 ## Quick start (Mac / Linux)
 
 ```bash
-git clone https://github.com/gameingwithrohan-cell/rag-qa-pipeline.git
+git clone https://github.com/RParameswar/rag-qa-pipeline.git
 cd rag-qa-pipeline
 # put at least one PDF into docs/ first
 bash setup.sh
