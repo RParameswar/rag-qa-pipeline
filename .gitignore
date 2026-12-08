@@ -1,0 +1,13 @@
+venv/
+chroma_db/
+__pycache__/
+.pytest_cache/
+.env
+.DS_Store
+results.md
+retrieval_results.md
+results_raw.json
+
+# Documents are not committed (add your own locally)
+docs/*
+!docs/README.md
